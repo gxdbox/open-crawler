@@ -1,0 +1,33 @@
+# 忽略敏感配置
+config.py
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+
+# 数据文件
+*.json
+*.html
+proxies.txt
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# 浏览器数据
+browser_data/
+*_data/
+
+# 日志
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
